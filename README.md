@@ -6,6 +6,8 @@ SourceRunnerML is a research software framework for **cgMLST-based microbial sou
 
 The stable v1.0 workflow has been developed primarily with *Campylobacter jejuni* and *Campylobacter coli*. Adaptation to other organisms requires organism-specific input handling and validation.
 
+SourceRunnerML helps researchers examine the likely sources of sampled isolates and understand the supporting evidence and uncertainty. Start with the existing synthetic example to learn the interface before reading the study-specific guidance.
+
 ## Start here
 
 | I want to… | Read / run |
