@@ -1,10 +1,12 @@
-# SourceRunnerML v1.0.0
+# SourceRunnerML
+
+![SourceRunnerML logo](sourcerunner_logo_square_tron.svg)
 
 SourceRunnerML is a research software framework for **cgMLST-based microbial source attribution**. It learns genomic patterns from source-labelled isolates and estimates how strongly new isolates resemble the represented source populations.
 
 > **Important:** source attribution is probabilistic. A prediction means “most similar to the represented reference population(s) under this model”; it does **not** prove an individual transmission event.
 
-The stable v1.0 workflow has been developed primarily with *Campylobacter jejuni* and *Campylobacter coli*. Adaptation to other organisms requires organism-specific input handling and validation.
+The established workflow has been developed primarily with *Campylobacter jejuni* and *Campylobacter coli*. Adaptation to other organisms requires organism-specific input handling and validation.
 
 SourceRunnerML helps researchers examine the likely sources of sampled isolates and understand the supporting evidence and uncertainty. Start with the existing synthetic example to learn the interface before reading the study-specific guidance.
 
@@ -17,9 +19,9 @@ SourceRunnerML helps researchers examine the likely sources of sampled isolates 
 | understand the modelling workflow and validation | [`docs/workflow.md`](docs/workflow.md) |
 | look up terminology | [`docs/glossary.md`](docs/glossary.md) |
 | see copy/paste command templates | [`examples/example_commands.md`](examples/example_commands.md) |
-| understand the completed Peru geographic-context study | [`examples/peru_geographic_context/START_HERE.md`](examples/peru_geographic_context/START_HERE.md) |
-| follow the planned Salmonella feasibility work | [`examples/salmonella_pilot/`](examples/salmonella_pilot/) |
-| see the Salmonella / Erika Austhof K01 study strand | [`examples/salmonella_erika_k01/`](examples/salmonella_erika_k01/) |
+| understand the completed Peru geographic-context study | [`examples/peru_geographic_context/START_HERE.md`](https://github.com/Benizao1980/SourceRunnerML/tree/main/examples/peru_geographic_context/START_HERE.md) |
+| follow the planned Salmonella feasibility work | [`examples/salmonella_pilot/`](https://github.com/Benizao1980/SourceRunnerML/tree/main/examples/salmonella_pilot/) |
+| see the Salmonella / Erika Austhof K01 study strand | [`examples/salmonella_erika_k01/`](https://github.com/Benizao1980/SourceRunnerML/tree/main/examples/salmonella_erika_k01/) |
 
 ## First run: synthetic example
 
@@ -43,9 +45,9 @@ The optional [grouped validation path](docs/grouped_validation.md) keeps supplie
 ST/CC/LIN/hierCC groups intact in outer CV and inner tuning. It currently requires
 `--cv_only`: it does not yet provide group-bootstrap inference or geographic/time
 holdouts. The unconfigured workflow remains isolate-stratified. See the
-[initial audit/release plan](docs/v1.1/INITIAL_AUDIT_AND_PLAN.md) and
-[representation benchmark/paper outline](docs/v1.1/REPRESENTATION_BENCHMARK_AND_PAPER.md).
-This is development work, not a v1.1 release or empirical validation claim.
+[initial audit/release plan](https://github.com/Benizao1980/SourceRunnerML/tree/main/docs/v1.1/INITIAL_AUDIT_AND_PLAN.md) and
+[representation benchmark/paper outline](https://github.com/Benizao1980/SourceRunnerML/tree/main/docs/v1.1/REPRESENTATION_BENCHMARK_AND_PAPER.md).
+This remains an experimental feature in the v1.1.0a1 research preview. Software tests on synthetic inputs do not establish empirical performance.
 
 ## Recommended workflow
 
@@ -123,7 +125,7 @@ The recommended wrapper can:
 - filter loci with excessive missingness and impute remaining missing alleles;
 - compare random forest, logistic regression, XGBoost, LightGBM and CatBoost when installed;
 - select models using balanced accuracy (default) or another supported metric;
-- write out-of-fold cross-validation predictions, confusion matrices and class-specific reports;
+- write cross-validation summaries, confusion matrices and class-specific reports;
 - retrain independent bootstrap models and evaluate out-of-bag performance;
 - average prediction probabilities across independently trained replicate models;
 - report uncertainty and low-confidence predictions rather than silently forcing certainty.
@@ -191,7 +193,7 @@ See [`docs/workflow.md`](docs/workflow.md) for interpretation guidance and [`doc
 
 ## Status and development priorities
 
-SourceRunnerML v1.0.0 is active research software. Current priorities are tracked as focused GitHub issues, particularly:
+SourceRunnerML is active research software. See the [v1.1.0a1 research preview notes](RELEASE_NOTES_v1.1.0a1.md) and [citation metadata](CITATION.cff). The study pages linked above remain available in the repository separately from the source archive. Current priorities are tracked as focused GitHub issues, particularly:
 
 - completing the Peru *C. coli* extension and deciding its validation design ([issue #11](https://github.com/Benizao1980/SourceRunnerML/issues/11));
 - comparing historical and corrected real-data validation, and evaluating nominal allele encodings ([issue #17](https://github.com/Benizao1980/SourceRunnerML/issues/17)).
