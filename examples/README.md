@@ -23,7 +23,7 @@ These use the **general v1.0 wrapper**.
 
 ### `peru_geographic_context/`
 
-[Start here](peru_geographic_context/START_HERE.md) for the reader map, required archival inputs and distinction between the frozen study and the generic wrapper.
+[Start here](https://github.com/Benizao1980/SourceRunnerML/blob/main/examples/peru_geographic_context/START_HERE.md) for the reader map, required archival inputs and distinction between the frozen study and the generic wrapper.
 
 A manuscript-scale worked study of geographic reference-population effects in Peruvian *Campylobacter jejuni*.
 
