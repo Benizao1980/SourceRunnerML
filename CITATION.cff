@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version."
+title: "SourceRunnerML"
+type: software
+version: "1.1.0a1"
+license: MIT
+repository-code: "https://github.com/Benizao1980/SourceRunnerML"
+abstract: "Research software for microbial source attribution using core-genome multilocus sequence typing (cgMLST) profiles."
+authors:
+  - given-names: Ben
+    family-names: Pascoe
+    orcid: "https://orcid.org/0000-0001-6376-5121"
+    affiliation: "Ineos Oxford Institute for Antimicrobial Research, University of Oxford"
