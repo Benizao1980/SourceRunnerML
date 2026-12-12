@@ -24,10 +24,10 @@ Use [`glossary.md`](glossary.md). It defines the terms used throughout the repos
 
 Worked studies live under [`../examples/`](../examples/), not in `docs/`, so that study-specific scientific designs remain clearly separated from the reusable software documentation.
 
-- [`../examples/peru_geographic_context/`](../examples/peru_geographic_context/) — frozen manuscript-scale Peru analysis and reproducibility record.
-- [`../examples/salmonella_pilot/`](../examples/salmonella_pilot/) — planned Salmonella feasibility/adaptation scaffold; no Salmonella performance results are currently claimed.
-- [`../examples/salmonella_erika_k01/`](../examples/salmonella_erika_k01/) — distinct Erika Austhof/K01 Salmonella source-attribution study plan; no Salmonella performance results are claimed.
-- [`../examples/peru_geographic_context/START_HERE.md`](../examples/peru_geographic_context/START_HERE.md) — rapid orientation to the Peru dataset requirements and fixed analysis.
+- [`../examples/peru_geographic_context/`](https://github.com/Benizao1980/SourceRunnerML/tree/main/examples/peru_geographic_context/) — frozen manuscript-scale Peru analysis and reproducibility record.
+- [`../examples/salmonella_pilot/`](https://github.com/Benizao1980/SourceRunnerML/tree/main/examples/salmonella_pilot/) — planned Salmonella feasibility/adaptation scaffold; no Salmonella performance results are currently claimed.
+- [`../examples/salmonella_erika_k01/`](https://github.com/Benizao1980/SourceRunnerML/tree/main/examples/salmonella_erika_k01/) — distinct Erika Austhof/K01 Salmonella source-attribution study plan; no Salmonella performance results are claimed.
+- [`../examples/peru_geographic_context/START_HERE.md`](https://github.com/Benizao1980/SourceRunnerML/tree/main/examples/peru_geographic_context/START_HERE.md) — rapid orientation to the Peru dataset requirements and fixed analysis.
 - [`../examples/toy_quickstart/make_toy_data.py`](../examples/toy_quickstart/make_toy_data.py) — synthetic cgMLST-like dataset generator for the tutorial.
 
 ## Design principle
