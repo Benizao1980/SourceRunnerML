@@ -1,4 +1,9 @@
-# SourceRunnerML v1.0.0
+# SourceRunnerML
+
+![SourceRunnerML logo](sourcerunner_logo_square_tron.svg)
+
+[![Release](https://img.shields.io/badge/release-v1.1.0a1-blue)](https://github.com/Benizao1980/SourceRunnerML/releases/tag/v1.1.0-alpha.1)
+[![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25139339.svg)](https://doi.org/10.5281/zenodo.25139339)
 
 SourceRunnerML is a research software framework for **cgMLST-based microbial source attribution**. It learns genomic patterns from source-labelled isolates and estimates how strongly new isolates resemble the represented source populations.
 
@@ -191,12 +196,18 @@ See [`docs/workflow.md`](docs/workflow.md) for interpretation guidance and [`doc
 
 ## Status and development priorities
 
-SourceRunnerML v1.0.0 is active research software. Current priorities are tracked as focused GitHub issues, particularly:
+SourceRunnerML is active research software. The first citable research preview, [v1.1.0a1](https://github.com/Benizao1980/SourceRunnerML/releases/tag/v1.1.0-alpha.1), was published on 13 December 2026. See the [release notes](RELEASE_NOTES_v1.1.0a1.md) for the distinction between established functionality and experimental features. Current priorities are tracked as focused GitHub issues, particularly:
 
 - completing the Peru *C. coli* extension and deciding its validation design ([issue #11](https://github.com/Benizao1980/SourceRunnerML/issues/11));
 - comparing historical and corrected real-data validation, and evaluating nominal allele encodings ([issue #17](https://github.com/Benizao1980/SourceRunnerML/issues/17)).
 
 Fold-contained preprocessing and organism-specific locus selection are implemented ([PR #15](https://github.com/Benizao1980/SourceRunnerML/pull/15)); optional nested hyperparameter tuning is implemented ([PR #16](https://github.com/Benizao1980/SourceRunnerML/pull/16)).
+
+## Citation
+
+Pascoe, B. (2026). *SourceRunnerML* (v1.1.0a1) [Research software]. Zenodo. [10.5281/zenodo.25139339](https://doi.org/10.5281/zenodo.25139339).
+
+[Published release](https://github.com/Benizao1980/SourceRunnerML/releases/tag/v1.1.0-alpha.1) · [Citation metadata](CITATION.cff). Cite the exact version used. The version DOI identifies the archived research preview, not an independent empirical validation or historical manuscript execution.
 
 ## License
 
